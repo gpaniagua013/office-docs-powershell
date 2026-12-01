@@ -2329,9 +2329,6 @@ Possible values are:
 - **$true**: All participants must explicitly accept a custom consent dialog before joining any meeting hosted by the tenant.
 - **$false**: No consent dialog is shown to participants before joining meetings.
 
-> [!NOTE]
-> This feature has not been fully released yet, so the setting will have no effect.
-
 ```yaml
 Type: Boolean
 Parameter Sets: (All)
@@ -2346,9 +2343,6 @@ Accept wildcard characters: False
 
 ### -PreMeetingConsentContentIdentifier
 A string identifier that references the Id of the PreMeetingConsentContent configuration stored as meeting settings. Used by the Teams client to determine whether its locally cached consent content is up to date. Updated automatically when consent content changes.
-
-> [!NOTE]
-> This feature has not been fully released yet, so the setting will have no effect.
 
 ```yaml
 Type: Guid
